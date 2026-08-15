@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicios</title>
+</head>
+
+<body>
+    <h2>Atividade 1 – Olá, Mundo!
+        Crie um programa que exiba:
+        Olá, Mundo!
+        Bem-vindo à programação em C.</h2>
+
+    <h3>Explicação:</h3>
+
+    <p>Nesta atividade, o objetivo é criar o primeiro programa em C e fazer com que ele mostre duas mensagens na tela.
+        Para isso, usamos a função printf(), que serve para exibir textos no terminal. Antes dela, colocamos #include
+        <stdio.h>, que adiciona ao programa a biblioteca responsável por funções de entrada e saída, incluindo o
+            printf(). Dentro do main(), que é a função onde o programa começa a ser executado, escrevemos os dois
+            printf(). O \n usado no final de cada frase serve para pular para a próxima linha. Essa questão é importante
+            porque apresenta a estrutura básica de um programa em C.</p>
+
+    <img src="img/1.png">
+
+    <h2>Atividade 2 – Apresentação
+        Solicite o nome e a idade do usuário e exiba uma mensagem de apresentação.</h2>
+
+    <h3>Explicação:</h3>
+
+    <p>Nesta atividade, o programa precisa receber o nome e a idade do usuário e depois apresentar essas informações na
+        tela. Primeiro, precisamos criar variáveis para armazenar os dados. Como a idade é um número inteiro, usamos uma
+        variável do tipo int. Para o nome, podemos usar uma variável do tipo char, capaz de armazenar texto. Depois de
+        criar as variáveis, usamos scanf() para receber a idade e fgets() para receber o nome. Em seguida, utilizamos
+        printf() para mostrar uma mensagem utilizando os valores que foram armazenados. O principal objetivo dessa
+        questão é entender que um programa pode receber informações do usuário, guardar essas informações em variáveis e
+        depois utilizá-las para produzir uma resposta.</p>
+
+    <img src="img/2.png">
+
+    <h2>Atividade 3 – Soma
+        Leia dois números inteiros e exiba a soma.</h2>
+
+    <h3>Explicação:</h3>
+
+    <p>Nesta atividade, o programa precisa ler dois números inteiros e apresentar a soma deles. Primeiro, criamos duas
+        variáveis do tipo int para armazenar os números digitados pelo usuário. Depois, usamos scanf() para receber os
+        valores. Quando os dois números já estão armazenados, fazemos a operação de soma usando o operador +. Podemos
+        guardar o resultado em uma terceira variável chamada soma e depois utilizar printf() para mostrar o resultado. O
+        raciocínio principal dessa questão é entender a sequência entrada, processamento e saída: o usuário fornece os
+        dois números, o programa realiza a soma e depois mostra o resultado.</p>
+
+    <img src="img/3.png">
+
+    <h2>Atividade 4 – Quatro operações
+        Leia dois números e mostre soma, subtração, multiplicação e divisão inteira.</h2>
+
+    <h3>Explicação:</h3>
+
+    <p>Nesta atividade, precisamos ler dois números e realizar quatro operações matemáticas: soma, subtração,
+        multiplicação e divisão inteira. Para isso, usamos duas variáveis do tipo int, pois o exercício pede números
+        inteiros e também uma divisão inteira. Depois de receber os dois valores com scanf(), podemos realizar cada
+        operação usando os operadores +, -, * e /. É importante entender que, quando usamos duas variáveis inteiras na
+        divisão, o resultado também será inteiro. Por exemplo, se fizermos 7 / 2, o resultado será 3, e não 3,5. Também
+        é importante verificar se o segundo número é diferente de zero antes da divisão, porque não existe divisão por
+        zero. Essa questão serve para praticar os principais operadores matemáticos da linguagem C.</p>
+
+    <img src="img/4.png">
+
+    <h2>Atividade 5 – Antecessor e sucessor
+        Leia um número inteiro e mostre seu antecessor e sucessor.</h2>
+
+    <h3>Explicação:</h3>
+
+    <P>Nesta atividade, precisamos receber um número inteiro e descobrir qual é o número que vem imediatamente antes e
+        qual vem imediatamente depois dele. O antecessor é encontrado diminuindo 1 do número informado, enquanto o
+        sucessor é encontrado adicionando 1. Por exemplo, se o usuário digitar 10, o antecessor será 9 e o sucessor será
+        11. Para resolver a questão, basta criar uma variável inteira, receber o número com scanf() e utilizar as
+        operações numero - 1 e numero + 1 dentro dos printf(). Essa questão ajuda a entender que nem sempre precisamos
+        criar uma variável para cada resultado; podemos fazer uma operação diretamente na hora de mostrar o resultado.
+    </P>
+
+    <img src="img/5.png">
+
+    <h2>Atividade 6 – Média
+        Leia duas notas (float) e calcule a média.</h2>
+
+    <h3>Explicação:</h3>
+
+    <p>Nesta atividade, o programa precisa receber duas notas e calcular a média delas. Como as notas podem possuir
+        valores decimais, como 7,5 ou 8,25, devemos utilizar o tipo float em vez de int. Depois de receber as duas
+        notas, calculamos a média somando as duas e dividindo o resultado por 2. A fórmula fica media = (nota1 + nota2)
+        / 2. Depois disso, usamos printf() para apresentar a média. Quando queremos mostrar um número float usamos %f, e
+        podemos utilizar %.2f para mostrar somente duas casas decimais. O objetivo principal dessa questão é aprender a
+        trabalhar com números decimais e realizar cálculos usando variáveis do tipo float.</p>
+
+    <img src="img/6.png">
+
+    <h2>Atividade 7 – Celsius para Fahrenheit
+        Leia uma temperatura em Celsius e converta usando F=(C*9/5)+32.</h2>
+
+    <h3>Explicação:</h3>
+
+    <P>Nesta atividade, precisamos receber uma temperatura em Celsius e convertê-la para Fahrenheit. O próprio exercício
+        fornece a fórmula que deve ser utilizada: F = (C * 9 / 5) + 32. Primeiro, criamos uma variável float para
+        armazenar a temperatura em Celsius e outra para armazenar o resultado em Fahrenheit. Depois, recebemos a
+        temperatura usando scanf() e aplicamos a fórmula. O resultado é então mostrado com printf(). Por exemplo, se o
+        usuário informar 25 graus Celsius, o programa fará o cálculo (25 * 9 / 5) + 32, chegando ao resultado de 77
+        graus Fahrenheit. Essa questão é importante porque mostra como transformar uma fórmula matemática em uma
+        expressão que possa ser entendida pelo computador.</P>
+
+    <img src="img/7.png">
+
+    <h2>Atividade 8 – Área do retângulo
+        Leia base e altura e calcule a área.</h2>
+
+    <h3>Explicação:</h3>
+
+    <p>Nesta atividade, precisamos calcular a área de um retângulo a partir da base e da altura. A fórmula matemática da
+        área é base multiplicada pela altura. Portanto, primeiro criamos duas variáveis para armazenar a base e a altura
+        e recebemos esses valores através do scanf(). Depois fazemos area = base * altura e armazenamos o resultado em
+        uma variável chamada area. Como a base e a altura podem possuir valores decimais, podemos utilizar float. Por
+        fim, mostramos o resultado usando printf(). O objetivo dessa questão é praticar a utilização de fórmulas
+        matemáticas simples dentro de um programa.</p>
+
+    <img src="img/8.png">
+
+    <h2>Atividade 9 – Salário
+        Leia valor da hora e quantidade de horas trabalhadas. Calcule o salário.</h2>
+
+    <h3>Explicação:</h3>
+
+    <p>Nesta atividade, precisamos calcular o salário de uma pessoa sabendo quanto ela recebe por hora e quantas horas
+        trabalhou. Para encontrar o salário, basta multiplicar o valor recebido por hora pela quantidade de horas
+        trabalhadas. Por exemplo, se uma pessoa recebe 20 reais por hora e trabalhou 40 horas, fazemos 20 * 40,
+        resultando em 800 reais. Para resolver, criamos uma variável float para o valor da hora, pois ele pode ter
+        centavos, e uma variável inteira para a quantidade de horas. Depois recebemos os valores com scanf(), fazemos a
+        multiplicação e mostramos o resultado. Essa questão trabalha novamente a ideia de transformar uma situação do
+        cotidiano em uma fórmula matemática e depois transformar essa fórmula em código.</p>
+
+    <img src="img/9.png">
+
+    <h2>Atividade 10 – Calculadora
+        Leia dois números e mostre soma, subtração, multiplicação, divisão e resto da
+        divisão.</h2>
+
+    <h3>Explicação:</h3>
+
+    <p>Nesta atividade, precisamos criar uma espécie de calculadora capaz de realizar várias operações entre dois
+        números. O programa deve receber dois números e mostrar a soma, a subtração, a multiplicação, a divisão e também
+        o resto da divisão. A soma usa +, a subtração usa -, a multiplicação usa * e a divisão usa /. Para descobrir o
+        resto de uma divisão entre números inteiros, usamos o operador %. Por exemplo, 10 % 3 resulta em 1, porque
+        quando dividimos 10 por 3, temos 3 como resultado inteiro e sobra 1. Assim como na atividade anterior,
+        precisamos tomar cuidado com o segundo número sendo zero, pois não podemos fazer uma divisão ou calcular o resto
+        de uma divisão por zero. Essa questão reúne praticamente todos os operadores matemáticos que foram apresentados
+        nos exercícios anteriores.</p>
+        
+    <img src="img/10.png">
+
+    <h2>Desafio Extra
+        Solicite nome, idade, nota 1 e nota 2. Exiba uma ficha do aluno contendo os
+        dados e a média final.</h2>
+
+    <h3>Explicação:</h3>
+
+    <p>No desafio, precisamos juntar vários conhecimentos utilizados nas atividades anteriores. O programa deve receber
+        o nome, a idade e duas notas de um aluno e depois apresentar uma ficha contendo essas informações e a média
+        final. Primeiro, criamos uma variável para cada informação, utilizando char para o nome, int para a idade e
+        float para as notas. Depois recebemos todos os dados através de fgets() e scanf(). Com as duas notas
+        armazenadas, calculamos a média utilizando a fórmula (nota1 + nota2) / 2. Finalmente, usamos vários printf()
+        para organizar e mostrar a ficha do aluno na tela. Essa questão é um pouco mais completa porque reúne entrada de
+        dados, diferentes tipos de variáveis, operações matemáticas e saída de informações em um único programa.</p>
+
+    <img src="img/extra.png">
+</body>
+
+</html>
